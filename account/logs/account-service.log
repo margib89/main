@@ -1,0 +1,99 @@
+2026-05-08 09:20:43 - o.b.a.AccountServiceApplicationTests - Starting AccountServiceApplicationTests using Java 17.0.15 with PID 68539 (started by cygnet in /home/cygnet/java/main/account)
+2026-05-08 09:20:43 - o.b.a.AccountServiceApplicationTests - Running with Spring Boot v4.0.6, Spring v7.0.7
+2026-05-08 09:20:43 - o.b.a.AccountServiceApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-05-08 09:20:44 - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-08 09:20:44 - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 48 ms. Found 1 JPA repository interface.
+2026-05-08 09:20:44 - org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-08 09:20:44 - org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-08 09:20:45 - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-08 09:20:45 - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-05-08 09:20:45 - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@33837bd4
+2026-05-08 09:20:45 - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-05-08 09:20:45 - org.hibernate.orm.core - HHH000511: The 12.22.0 version for [org.hibernate.dialect.PostgreSQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 13.0.0. Check the community dialects project for available legacy versions.
+2026-05-08 09:20:45 - org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-08 09:20:45 - o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/testdb]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 12.22
+	Default catalog/schema: testdb/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-08 09:20:47 - org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-08 09:20:47 - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-08 09:20:47 - o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-08 09:20:48 - o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-08 09:20:48 - o.b.a.AccountServiceApplicationTests - Started AccountServiceApplicationTests in 5.9 seconds (process running for 7.244)
+2026-05-08 09:20:49 - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-08 09:20:49 - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-05-08 09:20:49 - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-05-08 09:23:01 - o.b.a.AccountServiceApplicationTests - Starting AccountServiceApplicationTests using Java 17.0.15 with PID 69545 (started by cygnet in /home/cygnet/java/main/account)
+2026-05-08 09:23:01 - o.b.a.AccountServiceApplicationTests - Running with Spring Boot v4.0.6, Spring v7.0.7
+2026-05-08 09:23:01 - o.b.a.AccountServiceApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-05-08 09:23:01 - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-08 09:23:01 - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 48 ms. Found 1 JPA repository interface.
+2026-05-08 09:23:02 - org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-08 09:23:02 - org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-08 09:23:02 - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-08 09:23:02 - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-05-08 09:23:03 - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@2e030cc1
+2026-05-08 09:23:03 - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-05-08 09:23:03 - org.hibernate.orm.core - HHH000511: The 12.22.0 version for [org.hibernate.dialect.PostgreSQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 13.0.0. Check the community dialects project for available legacy versions.
+2026-05-08 09:23:03 - org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-08 09:23:03 - o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/testdb]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 12.22
+	Default catalog/schema: testdb/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-08 09:23:04 - org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-08 09:23:04 - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-08 09:23:04 - o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-08 09:23:05 - o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-08 09:23:05 - o.b.a.AccountServiceApplicationTests - Started AccountServiceApplicationTests in 4.541 seconds (process running for 5.769)
+2026-05-08 09:23:05 - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-08 09:23:05 - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-05-08 09:23:06 - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-05-08 09:45:25 - o.b.a.AccountServiceApplicationTests - Starting AccountServiceApplicationTests using Java 17.0.15 with PID 77191 (started by cygnet in /home/cygnet/java/main/account)
+2026-05-08 09:45:25 - o.b.a.AccountServiceApplicationTests - Running with Spring Boot v4.0.6, Spring v7.0.7
+2026-05-08 09:45:25 - o.b.a.AccountServiceApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-05-08 09:45:26 - o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-08 09:45:26 - o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 53 ms. Found 1 JPA repository interface.
+2026-05-08 09:45:26 - org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-08 09:45:26 - org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-08 09:45:27 - o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-08 09:45:27 - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-05-08 09:45:27 - com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4687366b
+2026-05-08 09:45:27 - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-05-08 09:45:27 - org.hibernate.orm.core - HHH000511: The 12.22.0 version for [org.hibernate.dialect.PostgreSQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 13.0.0. Check the community dialects project for available legacy versions.
+2026-05-08 09:45:27 - org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-08 09:45:27 - o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/testdb]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 12.22
+	Default catalog/schema: testdb/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-08 09:45:28 - org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-08 09:45:28 - o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-08 09:45:28 - o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-08 09:45:29 - o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-08 09:45:29 - o.b.a.AccountServiceApplicationTests - Started AccountServiceApplicationTests in 4.552 seconds (process running for 5.8)
+2026-05-08 09:45:29 - o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-08 09:45:29 - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-05-08 09:45:29 - com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

@@ -1,0 +1,32 @@
+server:
+  port: 8761
+spring:
+  application:
+    name: discovery-server
+
+eureka:
+  client:
+    register-with-eureka: false
+    fetch-registry: false
+
+logging:
+  file:
+    name: logs/discovery-server.log
+  pattern:
+    # This is the magic line that adds [service-name, traceId, spanId]
+    level: "%5p [${spring.application.name:-},%X{traceId:-},%X{spanId:-}]"
+  level:
+    root: INFO
+    io.micrometer.tracing: DEBUG
+    brave: DEBUG
+    com.netflix.eureka: INFO
+
+management:
+  tracing:
+    enabled: true
+    sampling:
+      probability: 1.0
+
+  zipkin:
+    tracing:
+      endpoint: http://localhost:9411/api/v2/spans

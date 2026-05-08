@@ -1,0 +1,53 @@
+plugins {
+    id 'java'
+    id "org.sonarqube" version '4.4.1.3373'
+    id "jacoco" //for code coverage
+}
+
+group = 'org.boi'
+version = '1.0-SNAPSHOT'
+sonar {
+    properties {
+        property "sonar.projectKey", "org.boi:main"
+        property "sonar.projectName", "main"
+        property "sonar.host.url", "http://localhost:9000" // Default for local SonarQube
+        property "sonar.token", "squ_554e8652b9ce38230f40cceac4f628458ec01cd9"
+        property "sonar.sourceEncoding", "UTF-8"
+        // Point to the coverage reports
+        property "sonar.coverage.jacoco.xmlReportPaths", "${buildDir}/reports/jacoco/test/jacocoTestReport.xml"
+    }
+}
+
+allprojects {
+    repositories {
+        mavenCentral()
+    }
+}
+
+subprojects {
+
+    apply plugin: 'java'
+    apply plugin: 'jacoco' // Apply Jacoco to all subprojects
+
+    java {
+        toolchain {
+            languageVersion = JavaLanguageVersion.of(17)
+        }
+    }
+    // Configure Jacoco to generate XML reports which Sonar can read
+    jacocoTestReport {
+        reports {
+            xml.required = true
+        }
+    }
+
+    // Ensure tests run before generating the coverage report
+    test {
+        useJUnitPlatform()
+        finalizedBy jacocoTestReport
+    }
+
+    tasks.withType(Test).configureEach {
+        useJUnitPlatform()
+    }
+}
